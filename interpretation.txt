@@ -1,0 +1,7 @@
+python (stack)
+fastapi
+streamlit frontend
+qdrant Vdb
+Inngest orchestration and observability
+llamaindex for ingestion
+gemini for ai components
