@@ -8,7 +8,7 @@ from google.generativeai import embed_content
 
 load_dotenv()
 
-genai.configure(api_key=os.getenv("AIzaSyB2pxu0iyokegaOVZm1GN3Hmqf18-BH_MM"))
+genai.configure(api_key=os.getenv("xxxxxxxxxxxxxxxxxx"))
 
 EMBED_MODEL = "models/text-embedding-001"
 EMBED_DIM = 768
